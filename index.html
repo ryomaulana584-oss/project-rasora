@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RASORA - Platform Surplus Food & Ekonomi Sirkular Indonesia</title>
+    <meta name="description" content="Selamatkan makanan surplus layak konsumsi di sekitar Anda dengan harga hemat. Dukung UMKM kuliner Surabaya dan bantu kurangi food waste bersama RASORA.">
+    <meta name="keywords" content="food waste, surplus food, makanan murah, ekonomi sirkular, umkm kuliner, surabaya, rasora">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#home" id="nav-brand">
+                <span class="brand-text"><i class="bi bi-recycle text-success me-1"></i>RASORA</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home" id="nav-home">Beranda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#tentang" id="nav-about">Tentang Kami</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#fitur" id="nav-features">Fitur</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#kategori" id="nav-categories">Kategori</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#cara-kerja" id="nav-how-it-works">Cara Kerja</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#tim" id="nav-team">Tim Kami</a>
+                    </li>
+                    <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+                        <a href="#download" class="btn btn-primary-custom w-100" id="btn-nav-download">Unduh Aplikasi</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="home">
+        <div class="container">
+            <div class="row align-items-center">
+                <!-- Left Content -->
+                <div class="col-lg-6 mt-4 mt-lg-0">
+                    <div class="hero-badge reveal">
+                        <i class="bi bi-leaf-fill"></i> Gerakan Penyelamatan Makanan Surabaya
+                    </div>
+                    <h1 class="hero-title reveal" style="transition-delay: 0.1s;">
+                        Selamatkan Makanan <span class="text-success">Surplus</span>, Nikmati Harga <span class="text-warning">Hemat</span>!
+                    </h1>
+                    <p class="hero-subtitle reveal" style="transition-delay: 0.2s;">
+                        <strong>RASORA</strong> (Revalue and Save Overproduced Ready-food Assets) menghubungkan UMKM kuliner yang memiliki produk surplus layak makan dengan konsumen yang ingin menikmati makanan lezat berkualitas dengan diskon hingga 70%.
+                    </p>
+                    <div class="d-flex flex-column flex-sm-row gap-3 mt-4 reveal" style="transition-delay: 0.3s;">
+                        <a href="#fitur" class="btn btn-primary-custom d-flex align-items-center justify-content-center gap-2" id="btn-hero-explore">
+                            <i class="bi bi-search"></i> Cari Makanan Terdekat
+                        </a>
+                        <a href="#download" class="btn btn-outline-custom d-flex align-items-center justify-content-center gap-2" id="btn-hero-partner">
+                            <i class="bi bi-shop"></i> Gabung Sebagai Mitra UMKM
+                        </a>
+                    </div>
+                    
+                    <!-- Quick Stats Badges -->
+                    <div class="row mt-5 reveal" style="transition-delay: 0.4s;">
+                        <div class="col-4 border-end">
+                            <h4 class="text-success mb-0 fw-bold">70%</h4>
+                            <small class="text-muted">Maksimal Diskon</small>
+                        </div>
+                        <div class="col-4 border-end px-3">
+                            <h4 class="text-primary mb-0 fw-bold">Live</h4>
+                            <small class="text-muted">Geo-Location</small>
+                        </div>
+                        <div class="col-4 px-3">
+                            <h4 class="text-warning mb-0 fw-bold">Eco</h4>
+                            <small class="text-muted">Save Points</small>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Right Illustration -->
+                <div class="col-lg-6 text-center mt-5 mt-lg-0 reveal" style="transition-delay: 0.2s;">
+                    <div class="hero-img-wrapper">
+                        <div class="hero-shape-1"></div>
+                        <img src="rasora_hero.png" alt="RASORA App Interface Mockup" class="hero-img img-fluid">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem & Mission Section -->
+    <section class="section-padding bg-white" id="tentang">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-5 mb-lg-0 reveal">
+                    <span class="section-tag">Masalah & Solusi</span>
+                    <h2 class="section-title">Mengapa RASORA Hadir di Tengah Kita?</h2>
+                    <p class="text-muted mb-4 lead">
+                        Data Kementerian Lingkungan Hidup (KLH) 2025 menunjukkan sisa makanan mendominasi timbulan sampah nasional sebesar <strong>40.76% hingga 40.79%</strong> dari total 20-25 juta ton sampah per tahun.
+                    </p>
+                    
+                    <!-- Problem Cards -->
+                    <div class="d-flex gap-3 mb-3 align-items-start">
+                        <div class="bg-danger-subtle p-3 rounded-3 text-danger">
+                            <i class="bi bi-trash-fill fs-4"></i>
+                        </div>
+                        <div>
+                            <h5 class="mb-1 text-dark">Dilema Food Waste UMKM</h5>
+                            <p class="text-muted mb-0">UMKM kuliner (bakery, café, catering) seringkali harus membuang produk surplus yang tak terjual sebelum tutup toko meskipun masih sangat layak konsumsi.</p>
+                        </div>
+                    </div>
+                    <div class="d-flex gap-3 align-items-start">
+                        <div class="bg-danger-subtle p-3 rounded-3 text-danger">
+                            <i class="bi bi-graph-down-arrow fs-4"></i>
+                        </div>
+                        <div>
+                            <h5 class="mb-1 text-dark">Kerugian Finansial Harian</h5>
+                            <p class="text-muted mb-0">Membuang sisa makanan langsung mengurangi margin keuntungan operasional harian para pelaku UMKM kuliner lokal.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Solution Cards Right -->
+                <div class="col-lg-6 reveal" style="transition-delay: 0.2s;">
+                    <div class="custom-card border-success bg-light" style="border-left: 6px solid var(--primary-color) !important;">
+                        <h4 class="text-success mb-3"><i class="bi bi-shield-check me-2"></i>Misi Ekonomi Sirkular RASORA</h4>
+                        <p class="text-muted">
+                            Kami percaya makanan lezat tidak seharusnya berakhir di TPA (Tempat Pembuangan Akhir). RASORA mengusung **Ekonomi Sirkular** yang menyelaraskan keuntungan ekonomi dengan kelestarian lingkungan:
+                        </p>
+                        <ul class="list-unstyled mt-3">
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i> <strong>Revalue:</strong> Memberikan nilai ekonomi baru bagi produk makanan berlebih.</li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i> <strong>Save:</strong> Menyelamatkan makanan dari pemborosan & mengurangi emisi karbon/metana.</li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i> <strong>Support:</strong> Membantu UMKM menambah pendapatan dan membantu konsumen berhemat.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Key Features Section -->
+    <section class="section-padding bg-light" id="fitur">
+        <div class="container">
+            <div class="text-center reveal">
+                <span class="section-tag">Fitur Unggulan</span>
+                <h2 class="section-title">Fitur Cerdas untuk Selamatkan Makanan</h2>
+                <p class="section-desc">Platform kami dirancang untuk memberikan kemudahan, kecepatan, dan keuntungan bagi pembeli dan penjual secara real-time.</p>
+            </div>
+            
+            <div class="row g-4 align-items-center">
+                <!-- Features List (Left) -->
+                <div class="col-lg-6">
+                    <div class="row g-4">
+                        <div class="col-12 reveal">
+                            <div class="custom-card d-flex gap-3 align-items-start">
+                                <div class="card-icon-wrapper icon-emerald mt-1">
+                                    <i class="bi bi-geo-alt-fill"></i>
+                                </div>
+                                <div>
+                                    <h4 class="h5">Marketplace Berbasis Geo-Location</h4>
+                                    <p class="text-muted mb-0">Menemukan sisa makanan lezat dari UMKM kuliner terdekat dalam radius yang disesuaikan untuk memastikan efisiensi pick-up & delivery.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 reveal" style="transition-delay: 0.1s;">
+                            <div class="custom-card d-flex gap-3 align-items-start">
+                                <div class="card-icon-wrapper icon-indigo mt-1">
+                                    <i class="bi bi-award-fill"></i>
+                                </div>
+                                <div>
+                                    <h4 class="h5">Save Points & Gamifikasi</h4>
+                                    <p class="text-muted mb-0">Setiap aksi penyelamatan makanan menghasilkan Save Points yang menyenangkan untuk dikoleksi dan ditukarkan dengan voucher diskon atau merchandise menarik.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 reveal" style="transition-delay: 0.2s;">
+                            <div class="custom-card d-flex gap-3 align-items-start">
+                                <div class="card-icon-wrapper icon-orange mt-1">
+                                    <i class="bi bi-bicycle"></i>
+                                </div>
+                                <div>
+                                    <h4 class="h5">Fleksibilitas Pick-up & Delivery</h4>
+                                    <p class="text-muted mb-0">Pilih untuk ambil sendiri langsung ke toko (tanpa ongkir) atau kirim melalui kurir lokal/ojek online yang terintegrasi di aplikasi.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Dynamic Pricing Interactive Simulator (Right) -->
+                <div class="col-lg-6 reveal" style="transition-delay: 0.2s;">
+                    <div class="simulator-card">
+                        <span class="simulator-badge">Simulasi Interaktif</span>
+                        <h3 class="h4 mb-3 text-dark"><i class="bi bi-clock-history text-warning me-2"></i>Harga Dinamis Real-Time</h3>
+                        <p class="text-muted mb-4 small">
+                            Algoritma RASORA secara otomatis menurunkan harga makanan seiring berjalannya waktu operasional toko mendekati tutup, mempercepat penjualan sebelum kedaluwarsa. Geser tombol waktu di bawah ini untuk melihat simulasinya!
+                        </p>
+                        
+                        <!-- Simulated Product Card -->
+                        <div class="product-preview">
+                            <span class="badge bg-success mb-2" id="discountBadge" style="display: none;">Diskon 0%</span>
+                            <div class="text-center">
+                                <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?q=80&w=300&auto=format&fit=crop" alt="Bakery Croissant" class="preview-img img-fluid">
+                                <h5 class="preview-name text-dark">Croissant Cokelat Premium</h5>
+                                <p class="text-muted small mb-1">Toko: Sweet & Crust Bakery</p>
+                                <div class="price-container">
+                                    <span class="original-price">Rp 30.000</span>
+                                    <span class="current-price" id="currentPrice">Rp 30.000</span>
+                                </div>
+                                <div class="badge bg-light text-dark p-2 border" id="savePointsEstimate">+30 Save Points</div>
+                            </div>
+                        </div>
+                        
+                        <!-- Slider and Controls -->
+                        <div class="form-group text-center">
+                            <label for="timeSlider" class="form-label fw-bold text-dark">Operasional & Waktu Penjualan</label>
+                            <input type="range" class="timeline-slider" id="timeSlider" min="0" max="100" value="0">
+                            <div class="time-labels">
+                                <span>Pagi (09:00)</span>
+                                <span>Sore (17:00)</span>
+                                <span>Tutup (21:50)</span>
+                            </div>
+                        </div>
+                        
+                        <div class="selected-time-banner" id="timeBanner">
+                            🥐 Segar dari oven! Stok melimpah untuk memulai hari.
+                        </div>
+                        <div class="text-center mt-2 small text-muted">
+                            Waktu Simulasi: <span id="timeText" class="fw-bold">09:00 - 12:00 WIB</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mitra Categories Section -->
+    <section class="section-padding bg-white" id="kategori">
+        <div class="container">
+            <div class="text-center reveal">
+                <span class="section-tag">Kategori Kuliner</span>
+                <h2 class="section-title">Jenis Makanan Surplus yang Diselamatkan</h2>
+                <p class="section-desc">RASORA bekerja sama dengan berbagai jenis usaha kuliner lokal berskala menengah-atas yang memproduksi makanan segar harian.</p>
+            </div>
+            
+            <div class="row g-4">
+                <!-- Bakery -->
+                <div class="col-sm-6 col-lg-3 reveal">
+                    <div class="category-card" id="cat-bakery">
+                        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?q=80&w=400&auto=format&fit=crop" alt="Bakery & Roti">
+                        <div class="category-info">
+                            <h4 class="category-title">Bakery & Roti</h4>
+                            <p class="category-desc">Roti tawar, roti manis, & bun harian tanpa pengawet.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Pastry -->
+                <div class="col-sm-6 col-lg-3 reveal" style="transition-delay: 0.1s;">
+                    <div class="category-card" id="cat-pastry">
+                        <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?q=80&w=400&auto=format&fit=crop" alt="Pastry & Desserts">
+                        <div class="category-info">
+                            <h4 class="category-title">Pastry & Dessert</h4>
+                            <p class="category-desc">Croissant, donuts, cake slices, pudding, & cookies premium.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Coffee Shop -->
+                <div class="col-sm-6 col-lg-3 reveal" style="transition-delay: 0.2s;">
+                    <div class="category-card" id="cat-coffee">
+                        <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?q=80&w=400&auto=format&fit=crop" alt="Coffee Shops">
+                        <div class="category-info">
+                            <h4 class="category-title">Coffee Shop Food</h4>
+                            <p class="category-desc">Sandwich, panini, quiche, dan makanan ringan pendamping kopi.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Catering -->
+                <div class="col-sm-6 col-lg-3 reveal" style="transition-delay: 0.3s;">
+                    <div class="category-card" id="cat-catering">
+                        <img src="https://images.unsplash.com/photo-1555244162-803834f70033?q=80&w=400&auto=format&fit=crop" alt="Catering Services">
+                        <div class="category-info">
+                            <h4 class="category-title">Katering Masakan</h4>
+                            <p class="category-desc">Paket nasi kotak harian, lauk pauk, atau sisa event premium layak konsumsi.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Dashboard Section -->
+    <section class="stats-section">
+        <div class="container text-center">
+            <h2 class="section-title mb-5 reveal">Dampak Nyata Bersama RASORA</h2>
+            <div class="row g-4">
+                <div class="col-6 col-md-3 reveal">
+                    <div class="stat-number" data-target="15000" data-suffix="+">0</div>
+                    <div class="stat-label">Makanan Diselamatkan</div>
+                </div>
+                <div class="col-6 col-md-3 reveal" style="transition-delay: 0.1s;">
+                    <div class="stat-number" data-target="8" data-suffix=".5 Ton">0</div>
+                    <div class="stat-label">Emisi CO2 Dicegah</div>
+                </div>
+                <div class="col-6 col-md-3 reveal" style="transition-delay: 0.2s;">
+                    <div class="stat-number" data-target="180" data-suffix="+">0</div>
+                    <div class="stat-label">Mitra UMKM Terdaftar</div>
+                </div>
+                <div class="col-6 col-md-3 reveal" style="transition-delay: 0.3s;">
+                    <div class="stat-number" data-target="450" data-suffix=" Jt+">0</div>
+                    <div class="stat-label">Kerugian Terselamatkan</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="section-padding bg-light" id="cara-kerja">
+        <div class="container text-center">
+            <span class="section-tag">Metode Pelaksanaan</span>
+            <h2 class="section-title">Bagaimana RASORA Bekerja?</h2>
+            <p class="section-desc">Pilih panduan langkah mudah baik sebagai konsumen pemburu makanan hemat maupun sebagai mitra UMKM.</p>
+            
+            <!-- Pill Navigation -->
+            <ul class="nav nav-pills nav-pills-custom justify-content-center reveal" id="pills-tab" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="pills-konsumen-tab" data-bs-toggle="pill" data-bs-target="#pills-konsumen" type="button" role="tab" aria-controls="pills-konsumen" aria-selected="true"><i class="bi bi-people-fill me-2"></i>Sebagai Konsumen</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="pills-mitra-tab" data-bs-toggle="pill" data-bs-target="#pills-mitra" type="button" role="tab" aria-controls="pills-mitra" aria-selected="false"><i class="bi bi-shop-window me-2"></i>Sebagai Mitra UMKM</button>
+                </li>
+            </ul>
+            
+            <!-- Tab Contents -->
+            <div class="tab-content text-start mt-4 reveal" id="pills-tabContent">
+                <!-- Consumer Steps -->
+                <div class="tab-pane fade show active" id="pills-konsumen" role="tabpanel" aria-labelledby="pills-konsumen-tab">
+                    <div class="row g-4">
+                        <div class="col-md-6 col-lg-3">
+                            <div class="step-card h-100">
+                                <div class="step-number">1</div>
+                                <h5 class="text-dark">Akses Aplikasi</h5>
+                                <p class="text-muted small mb-0">Unduh dan buka aplikasi RASORA, lihat daftar makanan surplus di sekitar Anda menggunakan sistem geo-location.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-3">
+                            <div class="step-card h-100">
+                                <div class="step-number">2</div>
+                                <h5 class="text-dark">Pilih & Pesan</h5>
+                                <p class="text-muted small mb-0">Pilih makanan dari bakery/café favorit dengan harga diskon dinamis sesuai waktu sisa konsumsi.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-3">
+                            <div class="step-card h-100">
+                                <div class="step-number">3</div>
+                                <h5 class="text-dark">Pembayaran Digital</h5>
+                                <p class="text-muted small mb-0">Lakukan pembayaran secara praktis, cepat, dan aman via E-Wallet (Gopay, OVO, ShopeePay) atau transfer bank.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-3">
+                            <div class="step-card h-100">
+                                <div class="step-number">4</div>
+                                <h5 class="text-dark">Ambil / Kirim & Reward</h5>
+                                <p class="text-muted small mb-0">Pilih ambil langsung (Pick-up) atau kirim (Delivery). Dapatkan **Save Points** instan setiap kali menyelamatkan makanan.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Merchant Steps -->
+                <div class="tab-pane fade" id="pills-mitra" role="tabpanel" aria-labelledby="pills-mitra-tab">
+                    <div class="row g-4">
+                        <div class="col-md-6 col-lg-3">
+                            <div class="step-card h-100" style="border-left-color: var(--secondary-color);">
+                                <div class="step-number bg-warning">1</div>
+                                <h5 class="text-dark">Pendaftaran Mitra</h5>
+                                <p class="text-muted small mb-0">Daftarkan usaha kuliner Anda di platform mitra. Tim RASORA akan memverifikasi legalitas & kualitas produk.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-3">
+                            <div class="step-card h-100" style="border-left-color: var(--secondary-color);">
+                                <div class="step-number bg-warning">2</div>
+                                <h5 class="text-dark">Upload Produk Surplus</h5>
+                                <p class="text-muted small mb-0">Unggah produk makanan berlebih yang masih sangat layak konsumsi beserta detail stok, foto, dan jam kedaluwarsa.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-3">
+                            <div class="step-card h-100" style="border-left-color: var(--secondary-color);">
+                                <div class="step-number bg-warning">3</div>
+                                <h5 class="text-dark">Harga Menurun Otomatis</h5>
+                                <p class="text-muted small mb-0">Sistem otomatis menerapkan harga dinamis seiring mendekati waktu tutup toko untuk memancing pembeli berdatangan cepat.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-3">
+                            <div class="step-card h-100" style="border-left-color: var(--secondary-color);">
+                                <div class="step-number bg-warning">4</div>
+                                <h5 class="text-dark">Terima Order & Cuan</h5>
+                                <p class="text-muted small mb-0">Siapkan makanan untuk di-pick up pembeli atau diserahkan ke driver ojek online. Ubah kerugian food waste menjadi keuntungan!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section-padding bg-white">
+        <div class="container">
+            <div class="text-center reveal">
+                <span class="section-tag">Ulasan Pengguna</span>
+                <h2 class="section-title">Apa Kata Mereka Tentang RASORA?</h2>
+                <p class="section-desc">Berikut umpan balik nyata dari para pemburu makanan surplus dan pemilik toko kuliner yang telah bergabung.</p>
+            </div>
+            
+            <div class="row g-4">
+                <!-- Testimonial 1 -->
+                <div class="col-md-4 reveal">
+                    <div class="testimonial-card h-100">
+                        <div class="quote-icon"><i class="bi bi-quote"></i></div>
+                        <div class="text-warning mb-2">
+                            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                        </div>
+                        <p class="text-muted card-text">
+                            "Sebagai mahasiswa rantau di Surabaya, platform ini penyelamat sekali! Saya bisa dapat croissant premium dan roti lezat dengan setengah harga di malam hari. Kantong hemat, perut kenyang, plus bisa kurangi sampah pangan."
+                        </p>
+                        <div class="user-meta">
+                            <div class="user-avatar text-success bg-success-subtle"><i class="bi bi-person-fill"></i></div>
+                            <div>
+                                <h6 class="user-name">Dimas Prasetyo</h6>
+                                <p class="user-role">Mahasiswa ITATS / Anak Kos</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Testimonial 2 -->
+                <div class="col-md-4 reveal" style="transition-delay: 0.1s;">
+                    <div class="testimonial-card h-100">
+                        <div class="quote-icon"><i class="bi bi-quote"></i></div>
+                        <div class="text-warning mb-2">
+                            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                        </div>
+                        <p class="text-muted card-text">
+                            "Sebelum memakai RASORA, kami terpaksa membuang 15-20 buah roti sisa pajangan setiap hari. Sekarang, 90% dari sisa stok tersebut habis diselamatkan oleh pengguna aplikasi menjelang toko tutup. Kami sangat terbantu mengurangi kerugian."
+                        </p>
+                        <div class="user-meta">
+                            <div class="user-avatar text-warning bg-warning-subtle"><i class="bi bi-shop"></i></div>
+                            <div>
+                                <h6 class="user-name">Ibu Herawati</h6>
+                                <p class="user-role">Pemilik Hera's Bakery & Pastry</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Testimonial 3 -->
+                <div class="col-md-4 reveal" style="transition-delay: 0.2s;">
+                    <div class="testimonial-card h-100">
+                        <div class="quote-icon"><i class="bi bi-quote"></i></div>
+                        <div class="text-warning mb-2">
+                            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                        </div>
+                        <p class="text-muted card-text">
+                            "Konsep Save Points dan gamifikasinya seru banget! Rasanya seperti main game sambil berkontribusi nyata menyelamatkan bumi. Tampilan aplikasinya sangat premium dan proses pick-up ke tokonya gampang sekali."
+                        </p>
+                        <div class="user-meta">
+                            <div class="user-avatar text-indigo bg-indigo-subtle"><i class="bi bi-person-heart"></i></div>
+                            <div>
+                                <h6 class="user-name">Siti Aminah</h6>
+                                <p class="user-role">Pekerja Kantoran / Eco-Enthusiast</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- App Download CTA Section -->
+    <section class="app-section bg-light" id="download">
+        <div class="container">
+            <div class="row align-items-center bg-white rounded-5 shadow p-4 p-md-5 g-5 reveal">
+                <div class="col-lg-7">
+                    <span class="section-tag">Aplikasi Mobile</span>
+                    <h2 class="section-title text-start mb-3">Unduh Aplikasi RASORA Sekarang</h2>
+                    <p class="text-muted mb-4">
+                        Bergabunglah bersama ribuan masyarakat Surabaya yang telah menyelamatkan makanan lezat setiap harinya. Tersedia secara gratis untuk Android dan iOS. Mulailah petualangan ekonomi sirkular Anda!
+                    </p>
+                    <div class="d-flex flex-wrap gap-3">
+                        <!-- Play store badge simulator -->
+                        <a href="#" class="d-inline-block">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Dapatkan di Google Play" class="app-store-btn" style="height: 55px;">
+                        </a>
+                        <!-- App store badge simulator -->
+                        <a href="#" class="d-inline-block">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Download_on_the_App_Store_Badge.svg" alt="Unduh di App Store" class="app-store-btn" style="height: 55px;">
+                        </a>
+                    </div>
+                    
+                    <div class="mt-4 pt-3 border-top d-flex align-items-center gap-3">
+                        <div class="text-success"><i class="bi bi-shield-fill-check fs-2"></i></div>
+                        <div>
+                            <h6 class="mb-0 text-dark">Keamanan Pembayaran Terjamin</h6>
+                            <p class="mb-0 text-muted small">Mendukung QRIS, GoPay, OVO, ShopeePay, dan Transfer Bank.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-5 text-center d-none d-lg-block">
+                    <!-- Simple CSS smartphone container to showcase mock UI -->
+                    <div class="bg-dark mx-auto rounded-5 p-3 shadow-lg" style="width: 280px; height: 560px; border: 4px solid #1e293b;">
+                        <div class="bg-white w-100 h-100 rounded-4 overflow-hidden position-relative p-3 d-flex flex-column justify-content-between" style="font-size: 0.85rem;">
+                            <!-- Phone Status Bar -->
+                            <div class="d-flex justify-content-between text-muted x-small mb-2">
+                                <span>09:41</span>
+                                <div>
+                                    <i class="bi bi-wifi"></i> <i class="bi bi-battery-full"></i>
+                                </div>
+                            </div>
+                            
+                            <!-- App Header Mockup -->
+                            <div class="d-flex justify-content-between align-items-center border-bottom pb-2">
+                                <span class="fw-bold text-success"><i class="bi bi-recycle"></i> RASORA</span>
+                                <span class="badge bg-success-subtle text-success"><i class="bi bi-wallet2"></i> Rp45.000</span>
+                            </div>
+                            
+                            <!-- Search Bar Mockup -->
+                            <div class="bg-light p-2 rounded-3 text-start text-muted my-2"><i class="bi bi-search me-1"></i> Cari bakery terdekat...</div>
+                            
+                            <!-- Active Card Mockup -->
+                            <div class="flex-grow-1 d-flex flex-column justify-content-center">
+                                <div class="card border-0 bg-light p-2 text-center rounded-3">
+                                    <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?q=80&w=150&auto=format&fit=crop" class="img-fluid rounded-3 mb-2 mx-auto" style="height: 90px; object-fit: cover;">
+                                    <h6 class="mb-0 fw-bold text-dark text-truncate" style="font-size: 0.85rem;">Croissant Cokelat</h6>
+                                    <span class="text-danger fw-bold" style="font-size: 0.85rem;">Rp9.000 <span class="text-decoration-line-through text-muted small" style="font-size: 0.65rem;">Rp30k</span></span>
+                                    <div class="badge bg-danger text-white rounded-5 py-1 px-2 mt-1 mx-auto" style="font-size: 0.65rem; width: fit-content;">Diskon 70%</div>
+                                </div>
+                            </div>
+                            
+                            <!-- Button Mockup -->
+                            <button class="btn btn-success btn-sm w-100 mt-2 py-2" style="font-size: 0.75rem; border-radius: 8px;">Selamatkan Sekarang</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="section-padding bg-white" id="tim">
+        <div class="container">
+            <div class="text-center reveal">
+                <span class="section-tag">Tim Pengembang</span>
+                <h2 class="section-title">Kenalkan Tim Hebat Kami</h2>
+                <p class="section-desc">Mahasiswa Program Studi Sistem Informasi ITATS yang bertekad memberikan kontribusi nyata bagi masalah food waste di Indonesia.</p>
+            </div>
+            
+            <div class="row g-4 justify-content-center">
+                <!-- Member 1: Ayu -->
+                <div class="col-sm-6 col-lg-4 reveal">
+                    <div class="team-card h-100">
+                        <div class="team-avatar">AC</div>
+                        <span class="team-role">Ketua Tim</span>
+                        <h4 class="team-name">Ayu Cahyaningtiyas</h4>
+                        <p class="text-muted small mb-2">NIM: 13.2023.1.01158</p>
+                        <p class="team-dept">Sistem Informasi</p>
+                        <p class="team-dept text-secondary font-monospace" style="font-size: 0.8rem;"><i class="bi bi-envelope"></i> ayucahya0311@gmail.com</p>
+                    </div>
+                </div>
+                
+                <!-- Member 2: Ryo -->
+                <div class="col-sm-6 col-lg-4 reveal" style="transition-delay: 0.1s;">
+                    <div class="team-card h-100">
+                        <div class="team-avatar">RM</div>
+                        <span class="team-role">Anggota Tim</span>
+                        <h4 class="team-name">Ryo Rizky Maulana</h4>
+                        <p class="text-muted small mb-2">NIM: 13.2023.1.01191</p>
+                        <p class="team-dept">Sistem Informasi</p>
+                        <p class="team-dept text-secondary font-monospace" style="font-size: 0.8rem;"><i class="bi bi-envelope"></i> ryomaulana584@gmail.com</p>
+                    </div>
+                </div>
+                
+                <!-- Member 3: Meilani -->
+                <div class="col-sm-6 col-lg-4 reveal" style="transition-delay: 0.2s;">
+                    <div class="team-card h-100">
+                        <div class="team-avatar">MA</div>
+                        <span class="team-role">Anggota Tim</span>
+                        <h4 class="team-name">Meilani Putri Aryasanti</h4>
+                        <p class="text-muted small mb-2">NIM: 13.2024.1.01243</p>
+                        <p class="team-dept">Sistem Informasi</p>
+                        <p class="team-dept text-secondary font-monospace" style="font-size: 0.8rem;"><i class="bi bi-envelope"></i> Sayameiputri2305@gmail.com</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="pt-5 pb-4">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <h3 class="brand-text text-white mb-3"><i class="bi bi-recycle text-success me-1"></i>RASORA</h3>
+                    <p class="small text-muted">
+                        Platform digital surplus food berbasis ekonomi sirkular yang bertujuan mengurangi sampah makanan, menyokong pendapatan UMKM kuliner lokal, dan memberikan akses makanan terjangkau bagi konsumen.
+                    </p>
+                    <p class="small text-muted"><i class="bi bi-geo-alt text-success me-2"></i>Institut Teknologi Adhi Tama Surabaya (ITATS), Surabaya, Jawa Timur</p>
+                </div>
+                
+                <div class="col-sm-6 col-lg-2 offset-lg-1">
+                    <h5 class="footer-heading">Navigasi</h5>
+                    <ul class="footer-links">
+                        <li><a href="#home">Beranda</a></li>
+                        <li><a href="#tentang">Tentang Kami</a></li>
+                        <li><a href="#fitur">Fitur Utama</a></li>
+                        <li><a href="#kategori">Kategori Kuliner</a></li>
+                        <li><a href="#cara-kerja">Cara Kerja</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-sm-6 col-lg-2">
+                    <h5 class="footer-heading">Kemitraan</h5>
+                    <ul class="footer-links">
+                        <li><a href="#download">Daftar Mitra Bakery</a></li>
+                        <li><a href="#download">Daftar Mitra Café</a></li>
+                        <li><a href="#download">Mitra Driver Logistik</a></li>
+                        <li><a href="#download">Panduan Onboarding</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3">
+                    <h5 class="footer-heading">Hubungi Kami</h5>
+                    <p class="small mb-3 text-muted">Hubungi tim pengembang RASORA ITATS untuk kemitraan usaha, investasi, atau kolaborasi lingkungan.</p>
+                    <div class="d-flex gap-2">
+                        <a href="mailto:ayucahya0311@gmail.com" class="social-btn"><i class="bi bi-envelope-fill"></i></a>
+                        <a href="https://github.com" target="_blank" class="social-btn"><i class="bi bi-github"></i></a>
+                        <a href="https://instagram.com" target="_blank" class="social-btn"><i class="bi bi-instagram"></i></a>
+                        <a href="https://linkedin.com" target="_blank" class="social-btn"><i class="bi bi-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <hr class="border-secondary my-4">
+            
+            <div class="row align-items-center">
+                <div class="col-md-6 text-center text-md-start small text-muted">
+                    &copy; 2026 RASORA ITATS. All rights reserved.
+                </div>
+                <div class="col-md-6 text-center text-md-end small text-muted mt-2 mt-md-0">
+                    Dirancang oleh Tim Program Studi Sistem Informasi ITATS Surabaya
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 Bundle JS with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="app.js"></script>
+</body>
+</html>
